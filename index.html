@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — Frete Legal</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #F5F4F0;
+      color: #1A1A1A;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #0F2D52;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    header .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 8px;
+    }
+    header .icon {
+      width: 52px; height: 52px;
+      background: #E87722;
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px;
+    }
+    header h1 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.5px;
+    }
+    header .subtitle {
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+      margin-top: 4px;
+    }
+
+    .bar {
+      background: #E87722;
+      text-align: center;
+      padding: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+
+    .meta {
+      background: #fff;
+      border: 1px solid #DDDA D0;
+      border-color: #DDD9C4;
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 28px;
+      font-size: 13px;
+      color: #5A5A5A;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .meta span strong { color: #1A1A1A; }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #0F2D52;
+      margin: 32px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #E87722;
+    }
+
+    h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1A1A1A;
+      margin: 18px 0 8px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #3A3A3A;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+    ul li {
+      font-size: 14px;
+      color: #3A3A3A;
+      margin-bottom: 6px;
+    }
+
+    .nao-coletamos {
+      background: #E8F5E9;
+      border: 1px solid #A5D6A7;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 12px 0;
+    }
+    .nao-coletamos li {
+      color: #2E7D32;
+      font-weight: 500;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 20px;
+      font-size: 13px;
+    }
+    thead tr {
+      background: #0F2D52;
+      color: #fff;
+    }
+    thead th {
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 600;
+    }
+    tbody tr:nth-child(even) { background: #F5F4F0; }
+    tbody tr:nth-child(odd)  { background: #fff; }
+    tbody td {
+      padding: 9px 14px;
+      color: #3A3A3A;
+      border-bottom: 1px solid #E8E6DF;
+    }
+
+    .api-card {
+      background: #fff;
+      border: 1px solid #DDD9C4;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+    }
+    .api-card .api-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #0F2D52;
+      margin-bottom: 8px;
+    }
+    .api-card .api-row {
+      display: flex;
+      gap: 8px;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+    .api-card .api-label {
+      font-weight: 600;
+      color: #5A5A5A;
+      min-width: 110px;
+    }
+    .api-card a {
+      color: #E87722;
+      text-decoration: none;
+    }
+
+    .destaque {
+      background: #FFF3E0;
+      border: 1px solid #FFB74D;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 12px 0;
+      font-size: 14px;
+      color: #E65100;
+      font-weight: 500;
+    }
+
+    .direitos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 12px 0;
+    }
+    .direito-item {
+      background: #fff;
+      border: 1px solid #DDD9C4;
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .direito-item strong {
+      display: block;
+      font-size: 13px;
+      color: #0F2D52;
+      margin-bottom: 3px;
+    }
+    .direito-item span {
+      font-size: 12px;
+      color: #5A5A5A;
+    }
+
+    .contato-box {
+      background: #0F2D52;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 12px;
+      color: #fff;
+    }
+    .contato-box h3 {
+      color: #E87722;
+      margin-bottom: 10px;
+    }
+    .contato-box a {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    footer {
+      background: #0F2D52;
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.5);
+      margin-top: 40px;
+    }
+    footer strong { color: rgba(255,255,255,0.8); }
+
+    @media (max-width: 500px) {
+      .direitos { grid-template-columns: 1fr; }
+      .meta { flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="icon">🚛</div>
+    <div>
+      <h1>Frete Legal</h1>
+      <div class="subtitle">Calculadora de Piso Mínimo ANTT</div>
+    </div>
+  </div>
+</header>
+
+<div class="bar">Política de Privacidade — em conformidade com a LGPD (Lei 13.709/2018)</div>
+
+<div class="container">
+
+  <div class="meta">
+    <span><strong>Última atualização:</strong> 03 de maio de 2026</span>
+    <span><strong>Versão:</strong> 1.0</span>
+    <span><strong>Contato:</strong> legalfrete9@gmail.com</span>
+  </div>
+
+  <h2>1. Quem somos</h2>
+  <p>
+    O aplicativo <strong>Frete Legal</strong> é uma ferramenta de cálculo do piso mínimo de frete
+    rodoviário de cargas, desenvolvida para auxiliar caminhoneiros autônomos e transportadores
+    no cumprimento da tabela oficial da ANTT (Agência Nacional de Transportes Terrestres),
+    conforme a Lei 13.703/2018 e a Portaria SUROC 3/2026.
+  </p>
+
+  <h2>2. Dados que coletamos</h2>
+
+  <h3>2.1 Dados fornecidos voluntariamente</h3>
+  <ul>
+    <li>Nome do veículo / apelido (opcional, salvo apenas no dispositivo)</li>
+    <li>Configurações de perfil: número de eixos, tipo de composição, consumo médio</li>
+    <li>Tipo de implemento (Baú, Sider, Tanque etc.)</li>
+  </ul>
+
+  <h3>2.2 Dados gerados automaticamente</h3>
+  <ul>
+    <li>Histórico de fretes calculados (salvo apenas no dispositivo local)</li>
+    <li>Preferências e configurações do aplicativo</li>
+  </ul>
+
+  <h3>2.3 Dados que NÃO coletamos</h3>
+  <ul class="nao-coletamos">
+    <li>✅ Não coletamos localização GPS</li>
+    <li>✅ Não coletamos CPF, RG ou qualquer identificação pessoal</li>
+    <li>✅ Não coletamos dados financeiros ou bancários</li>
+    <li>✅ Não exigimos cadastro, login ou e-mail</li>
+    <li>✅ Não compartilhamos dados com terceiros para fins comerciais</li>
+  </ul>
+
+  <h2>3. Como usamos os dados</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Dado</th>
+        <th>Finalidade</th>
+        <th>Onde fica</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Apelido do veículo</td>
+        <td>Personalização da interface</td>
+        <td>Apenas no seu dispositivo</td>
+      </tr>
+      <tr>
+        <td>Perfil (eixos, composição)</td>
+        <td>Pré-preencher o formulário de cálculo</td>
+        <td>Apenas no seu dispositivo</td>
+      </tr>
+      <tr>
+        <td>Histórico de cálculos</td>
+        <td>Consulta futura dos fretes calculados</td>
+        <td>Apenas no seu dispositivo</td>
+      </tr>
+      <tr>
+        <td>Cidades digitadas</td>
+        <td>Calcular distância via OpenStreetMap</td>
+        <td>Enviado ao OSRM (temporário, não armazenado)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>4. APIs de terceiros utilizadas</h2>
+
+  <div class="api-card">
+    <div class="api-title">🗺️ OpenStreetMap — Nominatim e OSRM</div>
+    <div class="api-row"><span class="api-label">Finalidade:</span> Busca de cidades e cálculo de distância por rodovia</div>
+    <div class="api-row"><span class="api-label">Dados enviados:</span> Nome das cidades digitadas pelo usuário</div>
+    <div class="api-row"><span class="api-label">Armazenamento:</span> Nenhum — consultas temporárias, sem retenção</div>
+    <div class="api-row"><span class="api-label">Política:</span> <a href="https://www.openstreetmap.org/copyright" target="_blank">openstreetmap.org/copyright</a></div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-title">📢 Google AdMob</div>
+    <div class="api-row"><span class="api-label">Finalidade:</span> Exibir anúncios na versão gratuita do aplicativo</div>
+    <div class="api-row"><span class="api-label">Dados enviados:</span> Identificadores de publicidade e dados técnicos do dispositivo</div>
+    <div class="api-row"><span class="api-label">Política:</span> <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></div>
+  </div>
+
+  <div class="api-card">
+    <div class="api-title">💳 Google Play Billing</div>
+    <div class="api-row"><span class="api-label">Finalidade:</span> Processar compra e restauração da versão Pro</div>
+    <div class="api-row"><span class="api-label">Dados enviados:</span> Informações de transação para validar a compra no Google Play</div>
+    <div class="api-row"><span class="api-label">Política:</span> <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></div>
+  </div>
+
+  <h2>5. Armazenamento e segurança</h2>
+  <div class="destaque">
+    🔒 Todos os dados pessoais são armazenados <strong>exclusivamente no dispositivo do usuário</strong>
+    usando SharedPreferences do Android. Não mantemos servidores com dados pessoais dos usuários.
+  </div>
+
+  <h2>6. Seus direitos — LGPD (Lei 13.709/2018)</h2>
+  <div class="direitos">
+    <div class="direito-item">
+      <strong>👁️ Acesso</strong>
+      <span>Visualize seus dados nas configurações do app</span>
+    </div>
+    <div class="direito-item">
+      <strong>✏️ Correção</strong>
+      <span>Edite qualquer informação no perfil do veículo</span>
+    </div>
+    <div class="direito-item">
+      <strong>🗑️ Exclusão</strong>
+      <span>Desinstale o app ou limpe o histórico nas configurações</span>
+    </div>
+    <div class="direito-item">
+      <strong>📦 Portabilidade</strong>
+      <span>Exportação do histórico em desenvolvimento</span>
+    </div>
+  </div>
+
+  <h2>7. Retenção de dados</h2>
+  <p>
+    Os dados ficam no dispositivo enquanto o app estiver instalado.
+    A desinstalação remove todos os dados locais automaticamente.
+  </p>
+
+  <h2>8. Crianças</h2>
+  <p>
+    Este aplicativo não é direcionado a menores de 18 anos e não coletamos
+    intencionalmente dados de crianças.
+  </p>
+
+  <h2>9. Alterações nesta política</h2>
+  <p>
+    Mudanças significativas serão comunicadas por notificação no próprio aplicativo.
+    A data da última atualização é exibida no topo desta página.
+  </p>
+
+  <h2>10. Contato</h2>
+  <div class="contato-box">
+    <h3>Fale conosco</h3>
+    <p style="color:rgba(255,255,255,0.8);font-size:14px;margin-bottom:8px;">
+      Dúvidas sobre privacidade ou exercício dos seus direitos:
+    </p>
+    <p style="color:#fff;font-size:14px;">
+      📧 <a href="mailto:legalfrete9@gmail.com">legalfrete9@gmail.com</a><br>
+      <span style="color:rgba(255,255,255,0.6);font-size:13px;">Responsável: Desenvolvedor do Frete Legal</span>
+    </p>
+  </div>
+
+  <p style="margin-top:28px;text-align:center;font-size:13px;color:#888;">
+    <em>Este aplicativo foi desenvolvido para defender os direitos dos caminhoneiros brasileiros.<br>
+    Seus dados pertencem a você.</em>
+  </p>
+
+</div>
+
+<footer>
+  <strong>Frete Legal</strong> — Calculadora de Piso Mínimo ANTT<br>
+  Política de Privacidade · Em conformidade com a LGPD · Lei 13.709/2018
+</footer>
+
+</body>
+</html>
